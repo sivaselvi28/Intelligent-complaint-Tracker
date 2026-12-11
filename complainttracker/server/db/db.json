@@ -1,0 +1,315 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "uuid": "cb94af5b-da2d-4cd0-91f0-aeebfa237aa8",
+      "name": "System Admin",
+      "email": "admin@cms.com",
+      "password": "$2a$10$Il2r.Kq4w0p1x91F1kY7b.i.cIpxB2uP/t5hUOi/yNfJP6vQxKogq",
+      "role": "admin",
+      "created_at": "2026-04-21T06:44:10.941Z",
+      "updated_at": "2026-04-21T06:44:10.941Z"
+    },
+    {
+      "id": 2,
+      "uuid": "940cb9a9-022f-4fd7-a297-3dd8c0dc5923",
+      "name": "Support Staff",
+      "email": "staff@cms.com",
+      "password": "$2a$10$hgAGfaLPLMNQMwypzerpB.evK2069BAgRZtiOkV72HFiGT3akv4HS",
+      "role": "staff",
+      "created_at": "2026-04-21T06:44:10.941Z",
+      "updated_at": "2026-04-21T06:44:10.941Z"
+    },
+    {
+      "id": 3,
+      "uuid": "f9bd5cd9-3ba3-441a-97bc-0b5ceafdaa5a",
+      "name": "sivaselvi",
+      "email": "sivaselvi@gmail.com",
+      "password": "$2a$10$lAFU1XiVVUm4ekeOwNsdeexgu8sv8dTIloVE8R.OXdFcuhjHqyVWy",
+      "role": "user",
+      "created_at": "2026-04-21T17:24:23.478Z",
+      "updated_at": "2026-04-21T17:24:23.478Z"
+    },
+    {
+      "id": 4,
+      "uuid": "0fe5e877-1f10-4f4a-a01e-03d4b9969717",
+      "name": "savitha",
+      "email": "savitha822006@gmail.com",
+      "password": "$2a$10$TbP7qZnLd1GfM2pxZJuSpOF.SGIdDKrIisMzedbX8T7XaebZZyRo2",
+      "role": "user",
+      "created_at": "2026-04-24T04:38:54.299Z",
+      "updated_at": "2026-04-24T04:38:54.299Z"
+    },
+    {
+      "id": 5,
+      "uuid": "d2227666-7d6d-4b62-ac05-e12c55886b57",
+      "name": "sajee",
+      "email": "sajeetha@gmail.com",
+      "password": "$2a$10$30dNmocFWLT0PT5HZsNio.UpIbkzLbNgrvN1KMdHZcXC9njxH0/3S",
+      "role": "user",
+      "created_at": "2026-04-24T08:09:19.432Z",
+      "updated_at": "2026-04-24T08:09:19.432Z"
+    },
+    {
+      "id": 6,
+      "uuid": "30b97740-967e-4aa1-a1c9-687f8b31cd37",
+      "name": "sivaselvi",
+      "email": "ssivasellamuthu@gmail.com",
+      "password": "$2a$10$JtE76z1hpFikHlKsnW4KkeQPQ9cdiLQ5km3PsASjtwV0i.nBF7Rh6",
+      "role": "user",
+      "created_at": "2026-04-24T08:50:47.143Z",
+      "updated_at": "2026-04-24T08:50:47.143Z"
+    }
+  ],
+  "complaints": [
+    {
+      "id": 3,
+      "complaint_id": "CMP-2026-00003",
+      "title": "water",
+      "description": "water problem in area",
+      "category": "Other",
+      "priority": "High",
+      "status": "Pending",
+      "user_id": 3,
+      "assigned_to": null,
+      "auto_prioritized": 1,
+      "raised_by_admin": 0,
+      "created_at": "2026-04-21T17:26:42.351Z",
+      "updated_at": "2026-04-21T17:26:42.351Z",
+      "resolved_at": null
+    },
+    {
+      "id": 2,
+      "complaint_id": "CMP-2026-00002",
+      "title": "billing",
+      "description": "rectify it",
+      "category": "Billing",
+      "priority": "Medium",
+      "status": "Verified",
+      "user_id": 1,
+      "assigned_to": null,
+      "auto_prioritized": 0,
+      "raised_by_admin": 1,
+      "created_at": "2026-04-21T13:46:43.240Z",
+      "updated_at": "2026-04-21T13:47:00.494Z",
+      "resolved_at": null
+    },
+    {
+      "id": 1,
+      "complaint_id": "CMP-2026-00001",
+      "title": "plumpimg issues",
+      "description": "need to rectify my complaint",
+      "category": "Technical",
+      "priority": "High",
+      "status": "Pending",
+      "user_id": 1,
+      "assigned_to": null,
+      "auto_prioritized": 1,
+      "raised_by_admin": 1,
+      "created_at": "2026-04-21T10:31:34.701Z",
+      "updated_at": "2026-04-21T10:31:34.701Z",
+      "resolved_at": null
+    },
+    {
+      "id": 4,
+      "complaint_id": "CMP-2026-00004",
+      "title": "internet issues",
+      "description": "Internet connection is not working since 9 AM today. I tried restarting the router multiple times but the issue persists. This is affecting my work as I am unable to attend online meetings.",
+      "category": "Technical",
+      "priority": "High",
+      "status": "Pending",
+      "user_id": 6,
+      "assigned_to": null,
+      "auto_prioritized": 1,
+      "raised_by_admin": 0,
+      "created_at": "2026-04-24T08:52:20.216Z",
+      "updated_at": "2026-04-24T08:52:20.216Z",
+      "resolved_at": null
+    }
+  ],
+  "attachments": [
+    {
+      "id": 1,
+      "complaint_id": "CMP-2026-00003",
+      "filename": "attachment-1776792402333-575551366.jpg",
+      "original_name": "What-do-you-do-when-the-faucet-is-leaking-f.jpg",
+      "mimetype": "image/jpeg",
+      "size": 96409,
+      "uploaded_at": "2026-04-21T17:26:42.351Z"
+    }
+  ],
+  "complaint_logs": [
+    {
+      "id": 1,
+      "complaint_id": "CMP-2026-00001",
+      "user_id": 1,
+      "action": "created",
+      "comment": "Complaint raised by admin with priority: High (auto-detected from keyword: \"issue\")",
+      "old_value": null,
+      "new_value": null,
+      "created_at": "2026-04-21T10:31:34.701Z"
+    },
+    {
+      "id": 2,
+      "complaint_id": "CMP-2026-00002",
+      "user_id": 1,
+      "action": "created",
+      "comment": "Complaint raised by admin with priority: Medium",
+      "old_value": null,
+      "new_value": null,
+      "created_at": "2026-04-21T13:46:43.240Z"
+    },
+    {
+      "id": 3,
+      "complaint_id": "CMP-2026-00002",
+      "user_id": 1,
+      "action": "status_changed",
+      "comment": null,
+      "old_value": "Pending",
+      "new_value": "Verified",
+      "created_at": "2026-04-21T13:47:00.494Z"
+    },
+    {
+      "id": 4,
+      "complaint_id": "CMP-2026-00003",
+      "user_id": 3,
+      "action": "created",
+      "comment": "Complaint submitted with priority: High (auto-detected from keyword: \"problem\")",
+      "old_value": null,
+      "new_value": null,
+      "created_at": "2026-04-21T17:26:42.351Z"
+    },
+    {
+      "id": 5,
+      "complaint_id": "CMP-2026-00004",
+      "user_id": 6,
+      "action": "created",
+      "comment": "Complaint submitted with priority: High (auto-detected from keyword: \"not working\")",
+      "old_value": null,
+      "new_value": null,
+      "created_at": "2026-04-24T08:52:20.216Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "complaint_id": "CMP-2026-00001",
+      "message": "New complaint: plumpimg issues [High]",
+      "type": "new_complaint",
+      "is_read": true,
+      "created_at": "2026-04-21T10:31:34.707Z"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "complaint_id": "CMP-2026-00001",
+      "message": "New complaint: plumpimg issues [High]",
+      "type": "new_complaint",
+      "is_read": false,
+      "created_at": "2026-04-21T10:31:34.712Z"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "complaint_id": "CMP-2026-00001",
+      "message": "Your complaint \"plumpimg issues\" was submitted. ID: CMP-2026-00001",
+      "type": "success",
+      "is_read": true,
+      "created_at": "2026-04-21T10:31:34.717Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "complaint_id": "CMP-2026-00002",
+      "message": "New complaint: billing [Medium]",
+      "type": "new_complaint",
+      "is_read": true,
+      "created_at": "2026-04-21T13:46:43.260Z"
+    },
+    {
+      "id": 5,
+      "user_id": 2,
+      "complaint_id": "CMP-2026-00002",
+      "message": "New complaint: billing [Medium]",
+      "type": "new_complaint",
+      "is_read": false,
+      "created_at": "2026-04-21T13:46:43.278Z"
+    },
+    {
+      "id": 6,
+      "user_id": 1,
+      "complaint_id": "CMP-2026-00002",
+      "message": "Your complaint \"billing\" was submitted. ID: CMP-2026-00002",
+      "type": "success",
+      "is_read": true,
+      "created_at": "2026-04-21T13:46:43.303Z"
+    },
+    {
+      "id": 7,
+      "user_id": 1,
+      "complaint_id": "CMP-2026-00002",
+      "message": "Your complaint \"billing\" status: Pending → Verified",
+      "type": "info",
+      "is_read": true,
+      "created_at": "2026-04-21T13:47:00.531Z"
+    },
+    {
+      "id": 8,
+      "user_id": 1,
+      "complaint_id": "CMP-2026-00003",
+      "message": "New complaint: water [High]",
+      "type": "new_complaint",
+      "is_read": true,
+      "created_at": "2026-04-21T17:26:42.363Z"
+    },
+    {
+      "id": 9,
+      "user_id": 2,
+      "complaint_id": "CMP-2026-00003",
+      "message": "New complaint: water [High]",
+      "type": "new_complaint",
+      "is_read": false,
+      "created_at": "2026-04-21T17:26:42.371Z"
+    },
+    {
+      "id": 10,
+      "user_id": 3,
+      "complaint_id": "CMP-2026-00003",
+      "message": "Your complaint \"water\" was submitted. ID: CMP-2026-00003",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-04-21T17:26:42.375Z"
+    },
+    {
+      "id": 11,
+      "user_id": 1,
+      "complaint_id": "CMP-2026-00004",
+      "message": "New complaint: internet issues [High]",
+      "type": "new_complaint",
+      "is_read": false,
+      "created_at": "2026-04-24T08:52:20.219Z"
+    },
+    {
+      "id": 12,
+      "user_id": 2,
+      "complaint_id": "CMP-2026-00004",
+      "message": "New complaint: internet issues [High]",
+      "type": "new_complaint",
+      "is_read": false,
+      "created_at": "2026-04-24T08:52:20.231Z"
+    },
+    {
+      "id": 13,
+      "user_id": 6,
+      "complaint_id": "CMP-2026-00004",
+      "message": "Your complaint \"internet issues\" was submitted. ID: CMP-2026-00004",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-04-24T08:52:20.234Z"
+    }
+  ],
+  "_counters": {
+    "complaints": 0
+  }
+}
